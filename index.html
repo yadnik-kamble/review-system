@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reviews</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="main">
+      <div class="left">
+        <form class="frm">
+          <div class="input-group">
+            <h2>Enter your Username</h2>
+            <input
+              type="text"
+              name="username"
+              id="username"
+              placeholder="username"
+            />
+            <div class="opts">
+              <h3>Rating </h3>
+              <select name="sel" id="drop">
+                <option value="" disabled selected>Select Rating</option>
+                <option value="⭐">⭐</option>
+                <option value="⭐⭐">⭐⭐</option>
+                <option value="⭐⭐⭐">⭐⭐⭐</option>
+                <option value="⭐⭐⭐⭐">⭐⭐⭐⭐</option>
+                <option value="⭐⭐⭐⭐⭐">⭐⭐⭐⭐⭐</option>
+              </select>
+            </div>
+            <div class="cmnt">
+              <h3>Comments</h3>
+              <textarea
+                name="comment"
+                id="comments"
+                cols="40"
+                rows="10"
+              ></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="btn">SUBMIT</button>
+        </form>
+      </div>
+
+      <div class="right">
+        <h2>Reviews</h2>
+        <div id="reviewsContainer"></div>
+      </div>
+    </div>
+    <div id="toast">Review Added ✔</div>
+
+    <script defer src="script.js"></script>
+  </body>
+</html>
